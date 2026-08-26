@@ -118,3 +118,14 @@ AUTH_SECRET=your_jwt_auth_secret_key
    ```bash
    npm run build
    ```
+<img width="1866" height="831" alt="Screenshot 2026-08-26 230949" src="https://github.com/user-attachments/assets/1970cf5c-f6c8-43a5-aa8e-04cbea9e8c0a" />
+<img width="1905" height="892" alt="Screenshot 2026-08-26 231812" src="https://github.com/user-attachments/assets/9961f424-84d6-4424-9cad-1b47116f1d1c" />
+<img width="1916" height="832" alt="Screenshot 2026-08-26 231036" src="https://github.com/user-attachments/assets/7cd5058c-305e-4288-8742-6a18cfbebd71" />
+<img width="1913" height="877" alt="Screenshot 2026-08-26 231144" src="https://github.com/user-attachments/assets/de71185c-478b-440c-9359-dca3b975349e" />
+<img width="1077" height="885" alt="Screenshot 2026-08-26 231310" src="https://github.com/user-attachments/assets/9ea131b1-9a10-4885-aeb7-5bf415c82013" />
+<img width="1905" height="899" alt="Screenshot 2026-08-26 231501" src="https://github.com/user-attachments/assets/8296c4a0-89c4-4c30-b3d8-9b11526bb0b0" />
+<img width="1919" height="868" alt="Screenshot 2026-08-26 231516" src="https://github.com/user-attachments/assets/bd7211d6-5f41-4728-8034-acb1f7568632" />
+<img width="1918" height="903" alt="Screenshot 2026-08-26 230900" src="https://github.com/user-attachments/assets/65a76932-485a-4717-b62f-dff01e3eb371" />
+<img width="1905" height="896" alt="Screenshot 2026-08-26 230918" src="https://github.com/user-attachments/assets/0dd6aed8-bb44-40a5-8e77-7778b401b995" />
+<img width="1695" height="631" alt="Screenshot 2026-08-26 230925" src="https://github.com/user-attachments/assets/6b6d2b9b-99cb-4ec8-bafa-ab7575466e58" />
+<img width="1919" height="892" alt="Screenshot 2026-08-26 231008" src="https://github.com/user-attachments/assets/e6c2d27e-b7b8-4eb4-9c95-8e2b254e0518" />
